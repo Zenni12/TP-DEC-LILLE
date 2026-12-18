@@ -1,0 +1,4 @@
+192.168.56.111 cluster.nodes.online = 2
+192.168.56.111 cluster.vip.local = 1
+192.168.56.113 cluster.nodes.online = 2
+192.168.56.113 cluster.vip.local = 0
