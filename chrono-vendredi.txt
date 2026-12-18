@@ -1,0 +1,4 @@
+2026-12-18 10:20:10 | debut de session vendredi, etat initial ok
+2026-12-18 10:55:58 | ORE-2041 : debut analyse
+2026-12-18 10:58:08 | test alerte disable
+2026-12-18 11:29:01 | alerte VIP indisponible validee (11:29:01 -> 11:32:36), expression corrigee : ajout de nodata
